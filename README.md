@@ -5,6 +5,8 @@ Página inicial de um aplicativo fictício de compras pelo celular, com layout d
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)
 
+**[Acesse online](https://kauacarrijo.github.io/easy-shopping-landing-page/)**
+
 ![Tela do projeto Easy Shopping](docs/preview.jpg)
 
 ## Destaques
